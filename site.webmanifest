@@ -1,0 +1,21 @@
+{
+ "name": "Erick's<webdev>",
+ "short_name": "Erick's webdev",
+ "lang": "pt-BR",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#0C0D10",
+ "theme_color": "#0C0D10",
+ "icons": [
+  {
+   "src": "fav/f1.svg",
+   "type": "image/svg+xml",
+   "sizes": "any"
+  },
+  {
+   "src": "fav/icon-512.png",
+   "type": "image/png",
+   "sizes": "512x512"
+  }
+ ]
+}
